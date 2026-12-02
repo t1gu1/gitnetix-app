@@ -1,4 +1,4 @@
-import{r as dt,u as lh,a as ch,o as dh,w as uh,s as _h,j as Ue,I as nn,C as fh,F as gh,b as $i,c as ph,d as vh,i as mh}from"./index-DWri1OtS.js";/**
+import{r as dt,u as lh,a as ch,o as dh,w as uh,s as _h,j as Ue,I as nn,C as fh,F as gh,b as $i,c as ph,d as vh,i as mh}from"./index-W7jNmbCI.js";/**
  * Copyright (c) 2014-2024 The xterm.js authors. All rights reserved.
  * @license MIT
  *
